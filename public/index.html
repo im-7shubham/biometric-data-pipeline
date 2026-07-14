@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biometric Data Pipeline</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Include Chart.js for real-time graphs -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="header">
+        <h1>Biometric Analysis Pipeline</h1>
+        <div class="status-indicator">
+            <div id="connection-dot" class="dot offline"></div>
+            <span id="connection-text">Offline</span>
+        </div>
+    </div>
+
+    <div class="dashboard">
+        <!-- Heart Rate Card -->
+        <div class="card">
+            <div class="card-header">
+                <h2>Heart Rate (BPM)</h2>
+                <div id="hr-value" class="current-value">--</div>
+            </div>
+            <div class="chart-container">
+                <canvas id="hrChart"></canvas>
+            </div>
+        </div>
+
+        <!-- GSR Card -->
+        <div class="card">
+            <div class="card-header">
+                <h2>Galvanic Skin Response (uS)</h2>
+                <div id="gsr-value" class="current-value">--</div>
+            </div>
+            <div class="chart-container">
+                <canvas id="gsrChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

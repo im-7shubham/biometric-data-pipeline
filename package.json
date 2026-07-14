@@ -1,0 +1,16 @@
+{
+  "name": "biometric-data-pipeline",
+  "version": "1.0.0",
+  "description": "Real-time biometric data ingestion and visualization pipeline.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "simulate": "node simulator.js"
+  },
+  "author": "Shubham Sunil Kumar",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.16.0"
+  }
+}
